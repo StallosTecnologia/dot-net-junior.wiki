@@ -6,8 +6,7 @@
 
 1. [Crie um branch e clone o repositorio](https://github.com/StallosTecnologia/dot-net-junior/wiki/Criar-Branch-da-Solu%C3%A7%C3%A3o)
 2. [Criação do Banco de Dados](https://github.com/StallosTecnologia/dot-net-junior/wiki/Cria%C3%A7%C3%A3o-do-Banco-de-Dados)
-4. Aplicação em Camadas
-3. Criação da Camada de Entidades da Solução
+3. [Criação da Camada de Entidades da Solução](https://github.com/StallosTecnologia/dot-net-junior/wiki/Camada-de-Entidades-da-Solu%C3%A7%C3%A3o)
 4. Criação da Camada de Infraestrutura da Solução
 5. Criação da Camada de Logica de Negocio da Solução
 6. Criação do Site 
