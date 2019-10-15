@@ -5,7 +5,8 @@
   Considerando o seguinte cenário desenvolva uma solução seguindo os passos descritos abaixo:
 
 1. [Crie um branch e clone o repositorio](https://github.com/StallosTecnologia/dot-net-junior/wiki/Criar-Branch-da-Solu%C3%A7%C3%A3o)
-2. Criação do Banco de Dados
+2. [Criação do Banco de Dados](https://github.com/StallosTecnologia/dot-net-junior/wiki/Cria%C3%A7%C3%A3o-do-Banco-de-Dados)
+4. Aplicação em Camadas
 3. Criação da Camada de Entidades da Solução
 4. Criação da Camada de Infraestrutura da Solução
 5. Criação da Camada de Logica de Negocio da Solução
