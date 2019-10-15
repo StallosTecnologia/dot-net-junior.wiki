@@ -1,0 +1,1 @@
+Nesta camada o candidato dever implementar o acesso a dados do ambiente sendo assim, desenvolver as classes que executarão a persistência dos dados na base de dados, está camada tem por somente prover acesso aos dados do ambiente.
