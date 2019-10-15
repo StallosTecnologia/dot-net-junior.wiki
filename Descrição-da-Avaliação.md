@@ -2,7 +2,7 @@
 
   Considerando o seguinte cenário desenvolva uma solução seguindo os passos descritos abaixo:
 
-1. [Crie um fork e clone o repositorio](https://github.com/StallosTecnologia/dot-net-junior/wiki/Criar-Branch-da-Solu%C3%A7%C3%A3o)
+1. [Crie um fork e clone o repositorio](https://github.com/StallosTecnologia/dot-net-junior/wiki/Criar-Fork-da-Solu%C3%A7%C3%A3o)
 2. [Criação do Banco de Dados](https://github.com/StallosTecnologia/dot-net-junior/wiki/Cria%C3%A7%C3%A3o-do-Banco-de-Dados)
 3. [Preparação do projeto](https://github.com/StallosTecnologia/dot-net-junior/wiki/Prepara%C3%A7%C3%A3o-do-Projeto)
 4. [Criação da camada de entidades da solução](https://github.com/StallosTecnologia/dot-net-junior/wiki/Camada-de-Entidades-da-Solu%C3%A7%C3%A3o)
