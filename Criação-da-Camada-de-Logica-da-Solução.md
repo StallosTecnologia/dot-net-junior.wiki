@@ -1,4 +1,4 @@
-A camada de logica de negócios tem por finalidade impor regras para que a aplicação se comporte de forma que corresponda as regras do ambiente em questão, as regras a serem implementadas nesta camada serão:
+A camada de logica de negócios tem por finalidade impor regras para que a aplicação se comporte de forma que corresponda as regras do ambiente em questão, esta camada deverá sem implementada na biblioteca de classe **LogicaNegocio** e as regras a serem implementadas nesta camada serão:
 
 1. Se o cliente for pessoa Física validar o numero do CPF com algorítimo de validação de CPF.
 2. Se o cliente for pessoa Jurídica validar o numero do CNPJ com algorítimo de validação de CNPJ.
